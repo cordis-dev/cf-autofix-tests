@@ -1,4 +1,4 @@
-const message = "Line one \
-Line two";
+const message = "Line one " +
+"Line two";
 
 export default message;

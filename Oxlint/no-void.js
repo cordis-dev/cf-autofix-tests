@@ -1,4 +1,4 @@
 export function clear(state) {
-    state.value = void 0;
+    state.value = undefined;
     return state;
 }

@@ -1,5 +1,5 @@
 export function countItems(items) {
-    let count;
+    let count = undefined;
     count = items.length;
     return count;
 }

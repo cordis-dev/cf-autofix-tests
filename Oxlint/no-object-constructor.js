@@ -1,4 +1,4 @@
-const settings = new Object();
-const cache = Object();
+const settings = {};
+const cache = {};
 
 export { settings, cache };

@@ -1,3 +1,3 @@
 export function restart() {
-    stop(), start();
+    stop(); start();
 }
